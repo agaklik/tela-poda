@@ -1,0 +1,62 @@
+<style>
+.sr-root{position:relative;overflow:hidden;border-radius:26px;padding:18px 22px 24px;font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif;color:#12301f;line-height:1.45;font-size:16px;box-sizing:border-box;max-width:1240px;margin:0 auto;text-align:left}
+.sr-root *{box-sizing:border-box;min-width:0}
+.sr-bg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;z-index:0;border:0;margin:0;max-width:none}
+.sr-glass{position:relative;z-index:1;border-radius:26px;background:linear-gradient(140deg,rgba(255,255,255,.76),rgba(255,255,255,.34) 60%,rgba(255,255,255,.46));-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.95),0 12px 30px rgba(15,61,36,.16)}
+.sr-head{display:inline-flex;align-items:center;gap:12px;padding:8px 20px 8px 10px;border-radius:99px;font-weight:bold;font-size:15px;color:#0f3d24}
+.sr-head img{width:34px;height:auto;margin:0}
+.sr-main{position:relative;z-index:1;display:flex;justify-content:center;margin-top:16px}
+.sr-copy{flex:1 1 430px;padding:24px 26px}
+.sr-tag{display:inline-block;padding:5px 14px;border-radius:99px;font-weight:bold;font-size:14px;color:#fff;background:linear-gradient(180deg,#2fb365,#1f8a4c);box-shadow:0 4px 12px rgba(31,138,76,.35);margin:0 0 12px}
+.sr-title{font-size:38px;line-height:1.08;font-weight:bold;color:#0f3d24;margin:0;letter-spacing:-.01em}
+.sr-lead{font-size:17px;color:#3d5a48;margin:10px 0 16px}
+.sr-lead b,.sr-step b,.sr-qr b,.sr-chip b{color:#0f3d24}
+.sr-steps{display:flex;flex-wrap:wrap;gap:12px}
+.sr-step{flex:1 1 150px;padding:14px;border-radius:20px;background:rgba(255,255,255,.6);border:1px solid #fff;box-shadow:0 6px 16px rgba(15,61,36,.1);font-size:15px;line-height:1.4}
+.sr-num{display:block;width:34px;height:34px;line-height:34px;text-align:center;border-radius:50%;font-weight:bold;font-size:17px;color:#fff;background:radial-gradient(circle at 35% 30%,#5fd690,#1f8a4c);margin:0 0 8px}
+.sr-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+a.sr-cta,a.sr-cta:visited{display:inline-block;padding:13px 24px;border-radius:99px;font-weight:bold;font-size:18px;color:#fff;text-decoration:none;background:linear-gradient(180deg,#f26a45,#e0401f);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),0 8px 18px rgba(224,64,31,.4)}
+a.sr-cta:hover{filter:brightness(1.07)}
+.sr-chip{display:inline-block;padding:9px 14px;border-radius:16px;font-weight:bold;font-size:15px;color:#0f3d24;background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(220,240,228,.85));border:1px solid #fff;box-shadow:0 3px 8px rgba(15,61,36,.12)}
+.sr-chip strong{color:#e0401f;font-size:18px}
+.sr-qr{display:flex;gap:14px;align-items:center;padding:12px 16px 12px 12px;border-radius:20px;margin-top:16px;max-width:420px}
+.sr-qr img{width:96px;height:96px;flex:none;background:#fff;border-radius:12px;padding:5px;margin:0}
+.sr-qr span{font-size:15px}
+.sr-stage{position:relative;flex:1 1 100%;height:540px;max-width:640px;margin:0 auto}
+.sr-halo{position:absolute;left:50%;top:70px;width:380px;height:380px;margin-left:-190px;border-radius:50%}
+.sr-shadow{position:absolute;left:50%;bottom:22px;width:150px;height:18px;margin-left:-75px;border-radius:50%;background:rgba(15,61,36,.25);z-index:1;animation:sr-shad 2.6s ease-in-out infinite}
+.sr-side{position:absolute;bottom:14px;z-index:1;margin:0}
+.sr-side.sr-l{left:0;width:140px}
+.sr-side.sr-r{right:0;width:130px}
+.sr-bubble{position:absolute;right:4%;top:0;width:250px;padding:14px 18px;border-radius:22px 22px 22px 6px;z-index:3;display:grid;font-weight:bold;font-size:18px;line-height:1.2;color:#0f3d24}
+.sr-bubble span{grid-area:1/1;opacity:0;animation:sr-say 16s infinite}
+.sr-bubble span:nth-child(2){animation-delay:3.2s}.sr-bubble span:nth-child(3){animation-delay:6.4s}.sr-bubble span:nth-child(4){animation-delay:9.6s}.sr-bubble span:nth-child(5){animation-delay:12.8s}
+.sr-desc{max-width:920px;margin:16px auto 0;padding:22px 26px;text-align:center}
+.sr-desc .sr-tag{margin:0 0 10px}
+.sr-dtitle{font-size:30px;line-height:1.12;font-weight:bold;color:#0f3d24;margin:0 0 10px}
+.sr-dtext{font-size:19px;line-height:1.45;color:#1d3f2b;margin:0}
+.sr-places{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0 0}
+.sr-place{display:inline-block;padding:9px 18px;border-radius:99px;font-weight:bold;font-size:17px;letter-spacing:.02em;color:#fff;background:linear-gradient(180deg,#f26a45,#e0401f);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),0 6px 14px rgba(224,64,31,.35)}
+.sr-note{display:block;margin:12px 0 0;font-size:15px;font-weight:bold;color:#1f8a4c}
+.sr-masc{position:absolute;left:50%;bottom:14px;width:264px;height:480px;margin:0 0 0 -132px;z-index:2;max-width:none;border:0}
+.sr-bub{position:absolute;right:2%;top:0;width:300px;height:auto;z-index:3;margin:0;max-width:none;border:0;filter:drop-shadow(0 10px 18px rgba(15,61,36,.18))}
+.sr-foot{position:relative;z-index:1;text-align:center;font-size:14px;color:#0f3d24;margin:18px 0 0}
+@keyframes sr-bob{0%,100%{transform:translateY(0) rotate(-3deg)}25%{transform:translateY(-14px) rotate(0)}50%{transform:translateY(0) rotate(3deg)}75%{transform:translateY(-14px) rotate(0)}}
+@keyframes sr-shad{0%,50%,100%{transform:scaleX(1)}25%,75%{transform:scaleX(.8);opacity:.7}}
+@keyframes sr-say{0%{opacity:0}2%,18%{opacity:1}21%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.sr-masc,.sr-shadow{animation:none}.sr-bubble span{animation:none}.sr-bubble span:first-child{opacity:1}}
+</style>
+<div class="sr-root">
+<img class="sr-bg" src="https://SEU-USUARIO.github.io/tela-poda/fundo.svg" alt="">
+<div class="sr-glass sr-head"><img src="https://SEU-USUARIO.github.io/tela-poda/brasao.png" width="34" height="42" alt="Brasão de Santa Rosa"><span>Prefeitura de Santa Rosa · Secretaria Municipal de Meio Ambiente</span></div>
+<div class="sr-glass sr-desc"><span class="sr-tag">Espaço público</span><h2 class="sr-dtitle">Solicitação de Poda ou Remoção de Árvores em espaço público</h2><p class="sr-dtext">Solicitação de <b>poda ou supressão</b> de árvores que necessitem de manutenção, situadas <b>exclusivamente</b> em:</p><div class="sr-places"><span class="sr-place">PRAÇAS</span><span class="sr-place">PARQUES PÚBLICOS</span><span class="sr-place">CANTEIROS CENTRAIS</span></div><span class="sr-note">Somente no perímetro urbano.</span></div>
+<div class="sr-main">
+<div class="sr-stage">
+<div class="sr-glass sr-halo"></div>
+<img class="sr-side sr-l" src="https://SEU-USUARIO.github.io/tela-poda/poda.svg" width="140" height="159" alt="">
+<img class="sr-side sr-r" src="https://SEU-USUARIO.github.io/tela-poda/toco.svg" width="130" height="71" alt="">
+<img class="sr-masc" src="https://SEU-USUARIO.github.io/tela-poda/mascote.svg" width="264" height="480" alt="Mascote da campanha">
+<img class="sr-bub" src="https://SEU-USUARIO.github.io/tela-poda/balao.svg" width="300" height="98" alt="Árvore da praça precisa de cuidado? Peça a poda ou a remoção aqui!">
+</div>
+</div>
+</div>
